@@ -1,33 +1,36 @@
-# Vishal Patil — Portfolio Website
+# Vishal Patil | Portfolio
 
-🌐 **Live Site:** [https://Vishalp9900.github.io/my-new-portfolio](https://Vishalp9900.github.io/my-new-portfolio)
+Personal portfolio for **Vishal Patil**, an AI/ML Engineer and Python Developer based in Bengaluru, India.
 
-A personal portfolio showcasing my skills, projects, and experience as an **AI/ML Engineer** and **Full Stack Developer**.
+🌐 **Live portfolio:** [Vishalp9900.github.io/my-new-portfolio](https://Vishalp9900.github.io/my-new-portfolio)
 
-## 🛠 Tech Stack
+## About
 
-- HTML5, CSS3, JavaScript (Vanilla)
-- Fonts: Syne, DM Sans, JetBrains Mono
-- Deployed via **GitHub Pages**
+Computer Science and Engineering graduate from City Engineering College, Bengaluru, with a CGPA of 8.2/10. Experienced in machine learning, NLP, and Python web development, including Django and Flask applications.
 
-## 📂 Structure
+## Portfolio highlights
 
-```
-my-new-portfolio/
-├── index.html       # Main portfolio page
-└── README.md        # This file
-```
+- **About:** Background, education, and career focus
+- **Skills:** Python, C++, Java, machine learning, NLP, Django, Flask, REST APIs, databases, and developer tools
+- **Projects:** AI-Powered Resume Analyzer, Food Delivery Web Application, and Fire Fighting Robot (ESP32)
+- **Experience:** Full Stack Developer Intern at Dhee Coding Lab and AI/ML Program Trainee at IIT Guwahati
+- **Certifications:** AI/ML, full-stack development, C++ data structures, and machine learning
+- **Contact:** Email, phone, LinkedIn, GitHub, and a downloadable resume
 
-## 🚀 Sections
+## Built with
 
-- **Hero** — Introduction with stats
-- **About** — Background, education, career objective
-- **Skills** — Full tech stack
-- **Projects** — Featured live projects
-- **Experience** — IIT Guwahati AI/ML & internships
-- **Contact** — Get in touch
+- HTML5, CSS3, and vanilla JavaScript
+- Syne, DM Sans, and JetBrains Mono fonts
+- GitHub Pages
 
-## 📬 Contact
+## Run locally
 
-- GitHub: [@Vishalp9900](https://github.com/Vishalp9900)
-- Location: Bengaluru, Karnataka, India
+Open `index.html` in a browser. Keep `Vishal_Patil_Resume.pdf` in the same folder so the resume download links work.
+
+## Contact
+
+- **Email:** [vp938029@gmail.com](mailto:vp938029@gmail.com)
+- **Phone:** [+91 82175 65099](tel:+918217565099)
+- **LinkedIn:** [linkedin.com/in/vishal-patil-07a70a24b](https://www.linkedin.com/in/vishal-patil-07a70a24b)
+- **GitHub:** [@Vishalp9900](https://github.com/Vishalp9900)
+- **Location:** Bengaluru, Karnataka, India
